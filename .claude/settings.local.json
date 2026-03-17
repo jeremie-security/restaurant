@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/jeremie/projet/calleb/restaurant/database -type f -name \"*migration*\" 2>/dev/null | head -5)",
+      "Bash(composer require:*)",
+      "Bash(php artisan:*)"
+    ]
+  }
+}
